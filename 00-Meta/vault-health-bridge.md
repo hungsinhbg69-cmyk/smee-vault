@@ -6,12 +6,12 @@ tags: [vault-health, audit]
 status: active
 type: reference
 created: 2026-06-19
-last_updated: 2026-12-10
+last_updated: 2026-12-15
 ---
 
 # Cầu nối Sức khỏe Kho lưu trữ
 
-## Chỉ số kiểm toán 2026-12-10
+## Chỉ số kiểm toán 2026-12-15
 
 ### Phân bố PARA
 
